@@ -1,0 +1,16 @@
+{
+  "client_id": "https://zhuzhuxia988.github.io/omnihub-oauth/tiktok-mcp-client.json",
+  "client_name": "OmniHub 跨境中枢",
+  "client_uri": "https://zhuzhuxia988.github.io/omnihub-oauth/",
+  "redirect_uris": [
+    "http://127.0.0.1:4000/api/tiktok-mcp/callback"
+  ],
+  "grant_types": [
+    "authorization_code",
+    "refresh_token"
+  ],
+  "response_types": [
+    "code"
+  ],
+  "token_endpoint_auth_method": "none"
+}
